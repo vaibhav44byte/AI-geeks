@@ -1,0 +1,46 @@
+# Ignore documents, presentations, and images
+*.pdf
+*.png
+*.jpg
+*.jpeg
+*.gif
+*.svg
+*.webp
+*.pptx
+*.ppt
+*.docx
+*.doc
+*.xlsx
+*.xls
+
+# Ignore HTML slide decks / exported documents (uncomment if you want to keep HTML files)
+# *.html
+
+# Python & Jupyter temporary files
+__pycache__/
+*.py[cod]
+*$py.class
+.ipynb_checkpoints/
+.pytest_cache/
+
+# Virtual environments
+venv/
+.venv/
+env/
+conda/
+
+# Environment variables & secrets
+.env
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Saved model binaries (optional - uncomment if you don't want to push large weights)
+# *.pkl
+# *.joblib
+# *.h5
+# *.pt
+# *.pth
